@@ -1,0 +1,13 @@
+name = "customoidc"
+main = "src/index.ts"
+compatibility_date = "2026-06-08"
+
+[vars]
+OIDC_CLIENT_ID = "custom-oidc-openai"
+OIDC_ALLOWED_EMAIL_DOMAIN = "example.com"
+LOGIN_REDIRECT_URI = "https://external.auth.openai.com/sso/oidc/<your-sso-id>/callback"
+
+[[kv_namespaces]]
+binding = "AUTH_CODES"
+id = "<your-kv-namespace-id>"
+preview_id = "<your-kv-preview-namespace-id>"
